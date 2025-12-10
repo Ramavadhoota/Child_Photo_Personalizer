@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+mediapipe
+replicate
+numpy
+opencv-python
+python-dotenv
